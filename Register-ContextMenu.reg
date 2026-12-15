@@ -1,0 +1,17 @@
+Windows Registry Editor Version 5.00
+
+; Register Context Menu for .lnk shortcuts in Windows Explorer, Desktop, and Start Menu
+[HKEY_CURRENT_USER\Software\Classes\lnkfile\shell\UninstallWithApp]
+@="Uninstall Application"
+"Icon"="\"%LOCALAPPDATA%\\UninstallContextMenu\\UninstallContextMenu.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\lnkfile\shell\UninstallWithApp\command]
+@="\"%LOCALAPPDATA%\\UninstallContextMenu\\UninstallContextMenu.exe\" \"%1\""
+
+; Register Context Menu directly on .exe files as well
+[HKEY_CURRENT_USER\Software\Classes\exefile\shell\UninstallWithApp]
+@="Uninstall Application"
+"Icon"="\"%LOCALAPPDATA%\\UninstallContextMenu\\UninstallContextMenu.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\exefile\shell\UninstallWithApp\command]
+@="\"%LOCALAPPDATA%\\UninstallContextMenu\\UninstallContextMenu.exe\" \"%1\""

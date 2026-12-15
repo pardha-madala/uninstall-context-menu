@@ -1,0 +1,5 @@
+Windows Registry Editor Version 5.00
+
+; Restores classic context menu as default in Windows 11 so all commands appear on direct right-click
+[HKEY_CURRENT_USER\Software\Classes\CLSID\{86ca1aa0-34aa-4e8b-a509-50c905bae2a2}\InprocServer32]
+@=""
